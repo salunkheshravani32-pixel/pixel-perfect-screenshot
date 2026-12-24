@@ -1,25 +1,45 @@
-Shop Empire
+🛍️ SHOP EMPIRE
 
-Shop Empire is a browser-based grocery shop tycoon game built with modern web technologies.
+A modern e-commerce web application designed to provide a smooth and convenient online shopping experience.
 
-🚀 Getting Started
+🌐 Live Website
 
-Prerequisites
+"Visit SHOP EMPIRE" (https://pixel-perfect-screenshot-self.vercel.app/)
 
-Make sure you have the following installed:
+✨ Features
 
-- "Node.js" (https://nodejs.org/) (LTS version recommended)
-- npm (included with Node.js)
+- Modern and responsive user interface
+- Product browsing and shopping experience
+- Clean and intuitive navigation
+- Mobile-friendly design
 
-Installation
+🛠️ Technologies Used
+
+- React
+- TypeScript
+- TanStack Start
+- Vite
+- Tailwind CSS
+
+📁 Project Structure
+
+pixel-perfect-screenshot-main/
+├── public/          # Static assets
+├── src/              # Application source code
+├── package.json      # Project dependencies and scripts
+├── vite.config.ts    # Vite configuration
+├── tsconfig.json     # TypeScript configuration
+└── README.md         # Project documentation
+
+💻 Run Locally
 
 Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/salunkheshravani32-pixel/pixel-perfect-screenshot.git
 
-Navigate to the project directory:
+Move into the project directory:
 
-cd pixel-perfect-screenshot-main
+cd pixel-perfect-screenshot
 
 Install dependencies:
 
@@ -29,43 +49,16 @@ Start the development server:
 
 npm run dev
 
-Open the local URL displayed in your terminal to access the application.
-
-🏗️ Production Build
-
-Create an optimized production build:
-
-npm run build
-
-Preview the production build locally:
-
-npm run preview
-
-🛠️ Technology Stack
-
-- React
-- TypeScript
-- TanStack Start
-- Vite
-
-📁 Project Structure
-
-Shop-Empire/
-├── public/       # Static assets
-├── src/          # Application source code
-├── package.json  # Dependencies and scripts
-└── README.md     # Project documentation
-
 🔐 Environment Variables
 
-If environment variables are required, store them in a local ".env" file.
+Store any required environment variables in a local ".env" file.
 
-Never commit secret keys, passwords, or sensitive credentials to GitHub.
+Never commit passwords, secret keys, or private credentials to GitHub.
+
+🚀 Deployment
+
+This project is deployed using Vercel and connected to GitHub for source control and deployment updates.
 
 📄 License
 
 All rights reserved unless a license is added to this repository.
-
----
-
-Developed independently with React, TypeScript, and modern web technologies.
