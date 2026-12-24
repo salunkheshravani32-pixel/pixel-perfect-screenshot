@@ -23,6 +23,8 @@ A modern e-commerce web application designed to provide a smooth and convenient 
 
 📁 Project Structure
 
+```text
+
 pixel-perfect-screenshot-main/
 ├── public/          # Static assets
 ├── src/              # Application source code
